@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frustrating Gov Site</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- COOKIE MAFIA -->
+<div id="cookieBox" class="cookie-box">
+  🍪 Accept cookies or national security may be affected.
+  <br><br>
+
+  <button onclick="acceptCookies()">
+    Accept
+  </button>
+
+  <button onclick="rejectCookies()">
+    Reject
+  </button>
+</div>
+
+<!-- LOGIN -->
+<div class="container">
+
+  <h1>Frustrating Gov Site</h1>
+
+  <marquee>
+    Government Portal Running On Emotional Damage Since 2004
+  </marquee>
+
+  <input type="text"
+    id="username"
+    placeholder="Citizen Name">
+
+  <input type="password"
+    id="password"
+    placeholder="Password">
+
+  <p id="captchaText"></p>
+
+  <input type="text"
+    id="captchaInput"
+    placeholder="Enter Captcha">
+
+  <button id="loginBtn">
+    Login
+  </button>
+
+</div>
+
+<!-- BOSS FIGHT -->
+<div id="bossFight" class="boss-fight hidden">
+
+  <h1>LOGIN BOSS FIGHT 😭</h1>
+
+  <p>
+    Defeat the Government Dragon To Login
+  </p>
+
+  <div class="health-bar">
+    <div id="bossHealth"></div>
+  </div>
+
+  <button onclick="attackBoss()">
+    Attack Boss
+  </button>
+
+</div>
+
+<!-- TSUNAMI -->
+<div id="tsunami" class="tsunami hidden">
+  🌊 TSUNAMI UPDATE 🌊
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

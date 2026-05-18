@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>
+Citizen Dashboard
+</h1>
+
+<marquee>
+⚠ Server experiencing emotional instability ⚠
+</marquee>
+
+<h2>
+Government Shopping Cart
+</h2>
+
+<div id="cart">
+
+  <div class="cart-item">
+    Income Certificate
+  </div>
+
+  <div class="cart-item">
+    Water Bill
+  </div>
+
+  <div class="cart-item">
+    Electricity Complaint
+  </div>
+
+</div>
+
+<h2 id="cartCount">
+3 items in cart
+</h2>
+
+<div id="thief" class="thief hidden">
+🦹
+</div>
+
+<button onclick="goForm()">
+Proceed To Certificate Form
+</button>
+
+<script>
+
+let items = 3;
+
+setTimeout(() => {
+
+  const thief =
+    document.getElementById("thief");
+
+  thief.classList.remove("hidden");
+
+  thief.style.left = "120%";
+
+  const cart =
+    document.getElementById("cart");
+
+  if(cart.children.length > 0){
+
+    cart.removeChild(cart.children[0]);
+
+    items--;
+
+    document.getElementById("cartCount")
+      .innerText = items +
+      " item stolen";
+
+  }
+
+}, 4000);
+
+function goForm(){
+
+  alert("Redirecting...");
+  alert("Redirect failed...");
+  alert("Retrying redirect...");
+
+  window.location.href = "form.html";
+
+}
+
+</script>
+
+</body>
+</html>

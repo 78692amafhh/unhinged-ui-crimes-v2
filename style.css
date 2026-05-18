@@ -1,0 +1,119 @@
+body{
+  background: yellow;
+  font-family: Comic Sans MS;
+  text-align: center;
+  transition: 0.5s;
+  overflow-x: hidden;
+}
+
+.container{
+  width: 350px;
+  margin: 80px auto;
+  background: lime;
+  padding: 20px;
+  border: 6px dashed red;
+}
+
+input{
+  width: 90%;
+  padding: 10px;
+  margin: 10px;
+  border: 4px solid blue;
+}
+
+button{
+  padding: 10px 20px;
+  background: red;
+  color: white;
+  border: none;
+  cursor: pointer;
+  margin: 10px;
+  font-size: 18px;
+}
+
+marquee{
+  font-size: 20px;
+  color: blue;
+}
+
+.cookie-box{
+  position: fixed;
+  bottom: 10px;
+  left: 10px;
+  background: white;
+  border: 4px solid red;
+  padding: 20px;
+  z-index: 9999;
+}
+
+.show-tsunami{
+  visibility: visible;
+  opacity: 1;
+}
+
+.boss-fight{
+  background: pink;
+  padding: 30px;
+  margin: 20px auto;
+  width: 400px;
+  border: 8px groove black;
+}
+
+.health-bar{
+  width: 100%;
+  height: 40px;
+  background: gray;
+  margin-top: 20px;
+}
+
+#bossHealth{
+  width: 100%;
+  height: 100%;
+  background: green;
+}
+
+.tsunami{
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,255,0.9);
+  color: white;
+  font-size: 50px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  z-index: 99999;
+
+  visibility: hidden;
+  opacity: 0;
+
+  transition: 0.5s;
+}
+
+.fake-popup{
+  position: fixed;
+  background: white;
+  border: 2px solid black;
+  padding: 10px;
+  z-index: 99999;
+}
+
+.cart-item{
+  background: white;
+  padding: 15px;
+  margin: 10px;
+  border: 3px dotted red;
+}
+
+.thief{
+  position: fixed;
+  top: 50%;
+  left: -200px;
+  font-size: 60px;
+  z-index: 999999;
+  transition: 4s linear;
+}

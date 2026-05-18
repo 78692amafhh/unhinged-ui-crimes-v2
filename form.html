@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Certificate Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>
+Income Certificate Form
+</h1>
+
+<input type="text"
+  id="father"
+  placeholder="Grandfather Name">
+
+<input type="text"
+  id="pet"
+  placeholder="Neighbour's Pet Name">
+
+<select id="blood">
+
+  <option value="">
+    Select Blood Group
+  </option>
+
+  <option>2G</option>
+<option>Bluetooth</option>
+<option>HDMI Positive</option>
+<option>USB-C Negative</option>
+<option>Windows XP+</option>
+
+</select>
+
+<br><br>
+
+<button onclick="submitForm()">
+Submit Form
+</button>
+
+<script>
+
+function submitForm(){
+
+  const father =
+    document.getElementById("father").value;
+
+  const pet =
+    document.getElementById("pet").value;
+
+  const blood =
+    document.getElementById("blood").value;
+
+  if(father === "" || pet === ""){
+
+    alert(
+      "All useless fields are mandatory"
+    );
+
+    return;
+  }
+
+  if(blood === ""){
+
+    alert(
+      "Please select your internet blood group"
+    );
+
+    return;
+  }
+
+  alert("Uploading documents...");
+  alert("Compressing government pixels...");
+  alert("Verifying DNA...");
+  alert("Checking emotional stability...");
+  alert("Are you sure?");
+  alert("Really sure?");
+  alert("Final sure?");
+
+  setTimeout(() => {
+
+    alert(
+      "Certificate Downloaded Successfully 😭"
+    );
+
+  }, 1500);
+
+}
+
+</script>
+
+</body>
+</html>
